@@ -11,6 +11,6 @@ RUN /app/bin/pip install -U pip && /app/bin/pip install --no-cache-dir \
         "setuptools==80.9.0" \
         "wheel==0.46.2" \
         "horse-with-no-namespace==20260202.0" \
-        "esdrt.content==2.0.4" \
+        "esdrt.content==2.0.5" \
         "esdrt.theme==2.0" \
         "collective.deletepermission==2.0.0a3"
