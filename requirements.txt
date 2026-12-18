@@ -1,0 +1,3 @@
+esdrt.content
+esdrt.theme
+collective.deletepermission

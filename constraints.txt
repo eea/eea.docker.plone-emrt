@@ -1,0 +1,4 @@
+# Plone core constraints are already provided by the plone/plone-backend base image.
+esdrt.content==2.0.8
+esdrt.theme==2.0
+collective.deletepermission==2.0.0a3
